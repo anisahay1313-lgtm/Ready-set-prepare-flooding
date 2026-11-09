@@ -1,0 +1,8 @@
+{
+  "name": "Flooding Resilience Tracker",
+  "description": "Test your household preparedness for flood alerts, flood warnings, and severe flooding with the British Red Cross Resilience Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

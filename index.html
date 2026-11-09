@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ready, set, prepare: flooding | British Red Cross</title>
+    <meta name="description" content="Test your household preparedness for flood alerts, flood warnings, and severe flooding with the British Red Cross Resilience Tracker." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='white'/><path d='M35 15h30v70H35zM15 35h70v30H15z' fill='%23BA1510'/></svg>" />
+    <style>
+      /* WCAG AAA visible focus indicators */
+      :focus-visible {
+        outline: 3px solid #000000 !important;
+        outline-offset: 2px !important;
+      }
+      /* WCAG AAA Respect prefers-reduced-motion */
+      @media (prefers-reduced-motion: reduce) {
+        *, ::before, ::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+          scroll-behavior: auto !important;
+        }
+      }
+      /* Ensure minimum touch target padding */
+      .touch-target {
+        min-height: 44px;
+        min-width: 44px;
+      }
+    </style>
+  </head>
+  <body class="bg-zinc-100 antialiased text-zinc-950 selection:bg-[#BA1510] selection:text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
